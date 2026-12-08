@@ -93,6 +93,8 @@ print(result["Currency_Code"])  # USD
 | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | [extract_invoice.java](extract_invoice.java) | OkHttp |
 | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) | [extract_invoice.cs](extract_invoice.cs) | HttpClient (.NET 6+) |
 | ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) | [extract_invoice.rb](extract_invoice.rb) | Net::HTTP |
+| ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white) | [extract_invoice.swift](extract_invoice.swift) | URLSession |
+| ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) | [extract_invoice.kt](extract_invoice.kt) | OkHttp |
 
 
 Every example supports both **local file upload** and **URL-based submission**, plus optional webhook callbacks.
